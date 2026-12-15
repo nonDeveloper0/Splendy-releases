@@ -10,7 +10,7 @@
 |---|---|
 | 🤖 Android | [APK 다운로드 (v1.0.34 Preview)](https://github.com/nonDeveloper0/Splendy-releases/releases/download/v1.0.34-preview.1/splendy-android.apk) |
 | 🍎 iOS | 준비 중 |
-| 🌐 Web | [웹에서 플레이하기](https://splendy.pjwater727.workers.dev) |
+| 🌐 Web | [웹에서 플레이하기](https://splendy.viaapex.workers.dev) |
 
 📦 [전체 버전 및 업데이트 내역](https://github.com/nonDeveloper0/Splendy-releases/releases)
 
@@ -47,7 +47,7 @@
 
 iOS 앱은 아직 준비 중이지만 웹 브라우저에서 플레이할 수 있습니다.
 
-1. Safari에서 [Splendy 웹사이트](https://splendy.pjwater727.workers.dev)에 접속합니다.
+1. Safari에서 [Splendy 웹사이트](https://splendy.viaapex.workers.dev)에 접속합니다.
 2. 공유 버튼을 누르고 **홈 화면에 추가**를 선택합니다.
 3. 홈 화면에 추가된 Splendy를 실행합니다.
 
