@@ -1,27 +1,30 @@
-# 💎 Splendy
+# 💎 Elemdor
 
-보드게임 스플렌더를 모바일과 웹에서 즐길 수 있도록 만든 **Splendy**입니다.
+원소를 모아 카드를 사고 신수를 맞이하는 2~4인 온라인 보드게임 **Elemdor**입니다. (옛 이름 Splendy)
 
-이 저장소는 Splendy의 설치 파일과 업데이트를 배포하기 위한 공간입니다. 소스코드는 포함되어 있지 않습니다.
+이 저장소는 Elemdor의 설치 파일과 업데이트를 배포하기 위한 공간입니다. 소스코드는 포함되어 있지 않습니다.
 
 ## 🎮 다운로드 및 플레이
 
 | 플랫폼 | 다운로드 |
 |---|---|
-| 🤖 Android | [APK 다운로드 (v1.0.34 Preview)](https://github.com/nonDeveloper0/Splendy-releases/releases/download/v1.0.34-preview.1/splendy-android.apk) |
+| 🤖 Android | [APK 다운로드 (v1.0.38 Preview)](https://github.com/nonDeveloper0/Splendy-releases/releases/download/v1.0.38-preview.1/splendy-android.apk) |
 | 🍎 iOS | 준비 중 |
 | 🌐 Web | [웹에서 플레이하기](https://splendy.viaapex.workers.dev) |
 
 📦 [전체 버전 및 업데이트 내역](https://github.com/nonDeveloper0/Splendy-releases/releases)
 
-## ✨ 1.0.34 업데이트
+## ✨ 1.0.38 업데이트
 
-- 1단계 1점 카드 비용이 **한 원소 5개 → 4개+1개**로 바뀌었어요.
-- 1단계 0점 카드 중 4개+1개짜리 5장이 **3개+2개**로 바뀌었어요.
-- 이전 버전 앱으로는 대전할 수 없으니 이 버전으로 업데이트해 주세요.
+- 시작 화면을 새로 꾸몄어요. 화면 어디를 눌러도 시작해요.
+- 게임 결과 화면이 바뀌었어요. 승자의 신수와 함께 순위와 보상을 한눈에 볼 수 있어요.
+- 글꼴을 바꿔 한글이 더 또렷하고 어느 기기에서나 같은 모습으로 보여요.
 
 ## 🕘 최근 업데이트
 
+- **1.0.37:** 이름을 Splendy에서 Elemdor로 변경(계정·레벨·코인은 그대로), 경험치·코인 보상 증가, 보안과 안정성 개선
+- **1.0.36:** 초록색 1단계 카드 비용을 토큰 2~4개로 조정
+- **1.0.34:** 1단계 1점 카드 비용이 한 원소 5개 → 4개+1개로 변경
 - **1.0.33:** 에테르 정제가 같은 원소 3개 → 에테르 1개로 변경 (차례를 쓰지 않고, 차례마다 1번 행동 전에 가능)
 - **1.0.32:** Google Play와 같은 서명으로 전환, 신수 맞이 안내, 연결 불안정 시 빠른 복구, 원소 세계관·카드·신수 그림·꾸미기·상점 등 1.0.10 이후 변경 모두 포함
 
@@ -47,9 +50,9 @@
 
 iOS 앱은 아직 준비 중이지만 웹 브라우저에서 플레이할 수 있습니다.
 
-1. Safari에서 [Splendy 웹사이트](https://splendy.viaapex.workers.dev)에 접속합니다.
+1. Safari에서 [Elemdor 웹사이트](https://splendy.viaapex.workers.dev)에 접속합니다.
 2. 공유 버튼을 누르고 **홈 화면에 추가**를 선택합니다.
-3. 홈 화면에 추가된 Splendy를 실행합니다.
+3. 홈 화면에 추가된 Elemdor를 실행합니다.
 
 ## 📢 안내사항
 
