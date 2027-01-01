@@ -8,20 +8,20 @@
 
 | 플랫폼 | 다운로드 |
 |---|---|
-| 🤖 Android | [APK 다운로드 (v1.0.38 Preview)](https://github.com/nonDeveloper0/Splendy-releases/releases/download/v1.0.38-preview.1/splendy-android.apk) |
+| 🤖 Android | [APK 다운로드 (v1.0.39 Preview)](https://github.com/nonDeveloper0/Splendy-releases/releases/download/v1.0.39-preview.1/splendy-android.apk) |
 | 🍎 iOS | 준비 중 |
 | 🌐 Web | [웹에서 플레이하기](https://splendy.viaapex.workers.dev) |
 
 📦 [전체 버전 및 업데이트 내역](https://github.com/nonDeveloper0/Splendy-releases/releases)
 
-## ✨ 1.0.38 업데이트
+## ✨ 1.0.39 업데이트
 
-- 시작 화면을 새로 꾸몄어요. 화면 어디를 눌러도 시작해요.
-- 게임 결과 화면이 바뀌었어요. 승자의 신수와 함께 순위와 보상을 한눈에 볼 수 있어요.
-- 글꼴을 바꿔 한글이 더 또렷하고 어느 기기에서나 같은 모습으로 보여요.
+- 타이틀 화면의 글꼴은 그대로 유지했어요.
+- 메뉴와 게임판, 결과 화면에 프리텐다드를 적용했어요. 카드 비용과 점수도 같은 글꼴로 보여요.
 
 ## 🕘 최근 업데이트
 
+- **1.0.38** 시작 화면을 새로 꾸미고 승자의 신수, 순위와 보상을 한 화면에 표시
 - **1.0.37:** 이름을 Splendy에서 Elemdor로 변경(계정·레벨·코인은 그대로), 경험치·코인 보상 증가, 보안과 안정성 개선
 - **1.0.36:** 초록색 1단계 카드 비용을 토큰 2~4개로 조정
 - **1.0.34:** 1단계 1점 카드 비용이 한 원소 5개 → 4개+1개로 변경
